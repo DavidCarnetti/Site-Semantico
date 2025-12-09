@@ -1,0 +1,156 @@
+<!-- Objetivo
+Os alunos deverão criar um site utilizando HTML semântico e CSS para responder a 10 perguntas abertas relacionadas aos conteúdos estudados: Web Design, Wireframes e Protótipos, HTML, CSS e JavaScript.
+
+Instruções:
+
+Crie um site simples com:
+
+Estrutura semântica do HTML5 (use elementos como <header>, <nav>, <main>, <section>, <article>, <footer>).
+
+Cada pergunta deve estar em uma seção ou artigo separado.
+
+Estilize o site com CSS externo (arquivo .css) aplicando pelo menos:
+
+Cores (texto e fundo)
+
+Fontes e tamanhos
+
+Espaçamento (margin e padding)
+
+Layout organizado
+
+Não é necessário adicionar interatividade com JavaScript (foco é HTML + CSS).
+
+
+
+
+Perguntas para responder no site
+1. O que é Web Design e qual sua relação com Front-End?
+
+2. Cite três princípios de design que melhoram a experiência do usuário.
+
+3. Qual a diferença entre Wireframe e Protótipo?
+
+4. Liste três ferramentas usadas para criar protótipos.
+
+5. Explique a função da tag <header> e dê um exemplo de uso.
+
+6. Qual a diferença entre uma tag em bloco e uma tag inline?
+
+7. Como aplicar CSS externo em um documento HTML?
+
+8. Cite três propriedades CSS comuns e sua função.
+
+9 .O que é DOM e como o JavaScript interage com ele?
+
+10. Escreva um exemplo simples de código JavaScript que exibe uma mensagem no console. -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade – HTML, CSS e Web Design</title>
+    <link rel="stylesheet" href="CaraPag.css">
+</head>
+<body>
+
+<header>
+    <h1>Atividade – Web Design, HTML, CSS e JavaScript</h1>
+    <nav>
+        <ul>
+            <li><a href="#q1">Web Design</a></li>
+            <li><a href="#q2">Design</a></li>
+            <li><a href="#q3">Wireframe</a></li>
+            <li><a href="#q4">Protótipos</a></li>
+            <li><a href="#q5">Header</a></li>
+            <li><a href="#q6">Tags</a></li>
+            <li><a href="#q7">CSS externo</a></li>
+            <li><a href="#q8">Propriedades CSS</a></li>
+            <li><a href="#q9">DOM</a></li>
+            <li><a href="#q10">JavaScript</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section id="q1">
+        <h2>1. O que é Web Design e qual sua relação com Front-End?</h2>
+        <p>Web Design é a área responsável pela criação visual e estrutural de páginas na web, envolvendo layout, cores, tipografia e experiência do usuário. Sua relação com o Front-End ocorre porque o desenvolvedor front-end transforma o design em código usando HTML, CSS e JavaScript.</p>
+    </section>
+
+    <section id="q2">
+        <h2>2. Cite três princípios de design que melhoram a experiência do usuário.</h2>
+        <ul>
+            <li>Hierarquia visual</li>
+            <li>Contraste</li>
+            <li>Consistência</li>
+        </ul>
+    </section>
+
+    <section id="q3">
+        <h2>3. Qual a diferença entre Wireframe e Protótipo?</h2>
+        <p>Wireframe é um esboço simples, geralmente sem cores ou detalhes, que define a estrutura da página. Já o protótipo é uma versão mais detalhada e interativa, simulando o funcionamento real do produto.</p>
+    </section>
+
+    <section id="q4">
+        <h2>4. Liste três ferramentas usadas para criar protótipos.</h2>
+        <ul>
+            <li>Figma</li>
+            <li>Adobe XD</li>
+            <li>Marvel App</li>
+        </ul>
+    </section>
+
+    <section id="q5">
+        <h2>5. Explique a função da tag &lt;header&gt; e dê um exemplo de uso.</h2>
+        <p>A tag <code>&lt;header&gt;</code> define o cabeçalho de uma página ou seção e geralmente contém logotipo, título e menus.</p>
+        <pre>
+&lt;header&gt;
+    &lt;h1&gt;Minha Página&lt;/h1&gt;
+&lt;/header&gt;
+        </pre>
+    </section>
+
+    <section id="q6">
+        <h2>6. Qual a diferença entre uma tag em bloco e uma tag inline?</h2>
+        <p>Tags em bloco ocupam toda a largura disponível e começam em uma nova linha, como &lt;div&gt; e &lt;section&gt;. Tags inline ocupam apenas o espaço necessário e não quebram linha, como &lt;span&gt; e &lt;a&gt;.</p>
+    </section>
+
+    <section id="q7">
+        <h2>7. Como aplicar CSS externo em um documento HTML?</h2>
+        <p>Para utilizar CSS externo, basta criar um arquivo <code>.css</code> e vinculá-lo no <code>&lt;head&gt;</code> do HTML:</p>
+        <pre>
+&lt;link rel="stylesheet" href="style.css"&gt;
+        </pre>
+    </section>
+
+    <section id="q8">
+        <h2>8. Cite três propriedades CSS comuns e sua função.</h2>
+        <ul>
+            <li><code>color</code> – Define a cor do texto.</li>
+            <li><code>background-color</code> – Define a cor de fundo.</li>
+            <li><code>margin</code> – Define espaçamento externo.</li>
+        </ul>
+    </section>
+
+    <section id="q9">
+        <h2>9. O que é DOM e como o JavaScript interage com ele?</h2>
+        <p>DOM (Document Object Model) é a representação estruturada do HTML. O JavaScript interage com o DOM manipulando elementos, estilos e eventos dinamicamente.</p>
+    </section>
+
+    <section id="q10">
+        <h2>10. Exemplo simples de código JavaScript que exibe mensagem no console.</h2>
+        <pre>
+console.log("Olá, mundo!");
+        </pre>
+    </section>
+
+</main>
+
+<footer>
+    <p>Atividade de Desenvolvimento Web – David Carnette 2025</p>
+</footer>
+
+</body>
+</html>

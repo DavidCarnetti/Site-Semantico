@@ -1,0 +1,133 @@
+/* -------------------- RESET -------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+/* -------------------- HEADER -------------------- */
+header {
+    width: 100%;
+    background: black;
+    padding: 15px 25px;
+    border-bottom: 2px solid #02ff2c;
+    box-shadow: 0px 0px 20px #02ff2c;
+}
+
+header h1 {
+    text-align: center;
+    color: #02ff2c;
+    font-size: 32px;
+}
+
+/* -------------------- NAV MENU -------------------- */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 15px;
+}
+
+nav ul li a {
+    color: #02ff2c;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: white;
+    text-shadow: 0px 0px 10px #02ff2c;
+}
+
+/* -------------------- MAIN -------------------- */
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    margin-top: 40px;
+}
+
+/* Seções */
+main section {
+    background: #000;
+    padding: 25px;
+    margin-bottom: 35px;
+    border-radius: 15px;
+    border: 2px solid #02ff2c;
+    box-shadow: 0px 0px 20px #02ff2c;
+}
+
+/* Títulos das perguntas */
+main h2 {
+    color: #02ff2c;
+    font-size: 26px;
+    margin-bottom: 12px;
+    text-shadow: 0px 0px 8px #02ff2c;
+}
+
+/* Texto */
+main p, main ul, main li {
+    font-size: 18px;
+    color: rgb(235, 235, 235);
+}
+
+/* Listas */
+main ul {
+    margin-left: 20px;
+}
+
+/* Código */
+pre {
+    background: #0f0f0f;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #02ff2c;
+    box-shadow: 0px 0px 10px #02ff2c;
+    color: white;
+    overflow-x: auto;
+}
+
+/* -------------------- FOOTER -------------------- */
+footer {
+    margin-top: 50px;
+    padding: 20px;
+    background: black;
+    text-align: center;
+    border-top: 2px solid #02ff2c;
+    box-shadow: 0px -5px 20px #02ff2c;
+}
+
+footer p {
+    color: white;
+    font-size: 16px;
+}
+
+/* -------------------- RESPONSIVIDADE -------------------- */
+@media (max-width: 600px) {
+    nav ul {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav ul li a {
+        font-size: 16px;
+    }
+
+    main section {
+        padding: 18px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+}
